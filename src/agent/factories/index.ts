@@ -14,7 +14,13 @@ export {
   type GeminiBackendOptions,
 } from './gemini';
 
+// OpenCode factory
+export {
+  createOpencodeBackend,
+  registerOpencodeAgent,
+  type OpencodeBackendOptions,
+} from './opencode';
+
 // Future factories:
 // export { createCodexBackend, registerCodexAgent, type CodexBackendOptions } from './codex';
 // export { createClaudeBackend, registerClaudeAgent, type ClaudeBackendOptions } from './claude';
-// export { createOpenCodeBackend, registerOpenCodeAgent, type OpenCodeBackendOptions } from './opencode';
